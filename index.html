@@ -1,0 +1,218 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Santa Burguer - Hamburgueria premium em Santa Maria - RS." />
+  <title>Santa Burguer | Hamburgueria Premium em Santa Maria</title>
+  <link rel="icon" href="icon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar" id="home">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="Início Santa Burguer">
+        <span class="brand-icon">SB</span>
+        <span class="brand-text">Santa Burguer</span>
+      </a>
+      <nav class="nav">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#avaliacoes">Avaliações</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <p class="kicker">Sabor lendário em Santa Maria</p>
+        <h1>O burger mais marcante da cidade.</h1>
+        <p class="hero-copy">
+          Carnes selecionadas, pão artesanal e combinações intensas. Experimente a experiência Santa Burguer na Rua Dr. Bozano, 1234 - Centro.
+        </p>
+        <div class="hero-actions">
+          <a href="#cardapio" class="btn btn-gold">Ver cardápio</a>
+          <a class="btn btn-red" target="_blank" rel="noopener" href="https://wa.me/5555999999999?text=Olá%20Santa%20Burguer!%20Quero%20fazer%20um%20pedido.">Pedir no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cardapio">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Cardápio</p>
+          <h2>Nossos burgers de destaque</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Santa Classic Burger" loading="lazy" />
+            <div class="card-body">
+              <h3>Santa Classic</h3>
+              <p>Pão brioche, blend 180g, cheddar, bacon crocante, cebola roxa e molho da casa.</p>
+              <div class="card-foot">
+                <strong>R$ 34,90</strong>
+                <a class="btn btn-small btn-red wa-order" href="#" data-message="Quero pedir o Santa Classic por R$ 34,90.">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=80" alt="Black Angus Burger" loading="lazy" />
+            <div class="card-body">
+              <h3>Black Angus</h3>
+              <p>Blend angus 200g, queijo prato, picles artesanal, alface-romana e maionese defumada.</p>
+              <div class="card-foot">
+                <strong>R$ 41,90</strong>
+                <a class="btn btn-small btn-red wa-order" href="#" data-message="Quero pedir o Black Angus por R$ 41,90.">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1606131731446-5568d87113aa?auto=format&fit=crop&w=900&q=80" alt="Bacon Supreme Burger" loading="lazy" />
+            <div class="card-body">
+              <h3>Bacon Supreme</h3>
+              <p>Blend 180g, cheddar cremoso, bacon extra, crispy de cebola e barbecue especial.</p>
+              <div class="card-foot">
+                <strong>R$ 39,90</strong>
+                <a class="btn btn-small btn-red wa-order" href="#" data-message="Quero pedir o Bacon Supreme por R$ 39,90.">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80" alt="Golden Melt Burger" loading="lazy" />
+            <div class="card-body">
+              <h3>Golden Melt</h3>
+              <p>Pão australiano, blend 180g, queijo dourado maçaricado, tomate confit e molho golden.</p>
+              <div class="card-foot">
+                <strong>R$ 37,90</strong>
+                <a class="btn btn-small btn-red wa-order" href="#" data-message="Quero pedir o Golden Melt por R$ 37,90.">Pedir</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="promocoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Promoções</p>
+          <h2>Ofertas que valem cada mordida</h2>
+        </div>
+        <div class="promo-grid">
+          <article class="promo-card highlight reveal">
+            <p class="tag">Combo do dia</p>
+            <h3>Santa Duo</h3>
+            <p>2 Santa Classic + 1 fritas grande + 2 refrigerantes em lata.</p>
+            <strong>De R$ 99,80 por R$ 79,90</strong>
+            <a class="btn btn-gold wa-order" href="#" data-message="Quero o combo do dia Santa Duo por R$ 79,90.">Garantir no WhatsApp</a>
+          </article>
+          <article class="promo-card reveal">
+            <p class="tag">Oferta especial</p>
+            <h3>Quarta do Bacon</h3>
+            <p>Qualquer burger com dobro de bacon por +R$ 6,00.</p>
+          </article>
+          <article class="promo-card reveal">
+            <p class="tag">Oferta especial</p>
+            <h3>Happy Hour Santa</h3>
+            <p>Das 18h às 20h: 20% OFF em burgers selecionados para consumo no local.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container about-wrap">
+        <div class="about-text reveal">
+          <p class="kicker">Sobre nós</p>
+          <h2>Santa Burguer: tradição, atitude e muito sabor</h2>
+          <p>
+            Nascemos em Santa Maria para elevar o padrão do hambúrguer artesanal. Cada lanche é montado na hora, com ingredientes frescos e técnicas de grelha que valorizam sabor e suculência.
+          </p>
+          <p>
+            Nosso ambiente combina energia urbana com acabamento premium. Seja para jantar em casal, reunir amigos ou pedir em casa, sua experiência precisa ser inesquecível.
+          </p>
+        </div>
+        <div class="about-gallery">
+          <img class="reveal" src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" alt="Ambiente interno da Santa Burguer" loading="lazy" />
+          <img class="reveal" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Mesa servida na hamburgueria" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="localizacao">
+      <div class="container location-wrap">
+        <div class="location-text reveal">
+          <p class="kicker">Localização</p>
+          <h2>Venha nos visitar</h2>
+          <p><strong>Endereço:</strong> Rua Dr. Bozano, 1234 - Centro</p>
+          <p><strong>Cidade:</strong> Santa Maria - RS</p>
+          <p><strong>Horário:</strong> Todos os dias, 18h às 00h</p>
+        </div>
+        <div class="map-frame reveal">
+          <iframe
+            title="Mapa Santa Burguer"
+            src="https://www.google.com/maps?q=Rua%20Dr.%20Bozano%2C%201234%20-%20Centro%2C%20Santa%20Maria%20-%20RS&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="avaliacoes">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Avaliações</p>
+          <h2>O que nossos clientes dizem</h2>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p>"Burger impecável, atendimento rápido e ambiente muito bonito. Virou meu favorito em Santa Maria."</p>
+            <strong>- Mariana S.</strong>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-label="5 estrelas">★★★★★</div>
+            <p>"O combo do dia vale muito. Ingredientes de qualidade e sabor absurdo."</p>
+            <strong>- Lucas R.</strong>
+          </article>
+          <article class="review-card reveal">
+            <div class="stars" aria-label="4 estrelas">★★★★☆</div>
+            <p>"Entrega chegou quente e muito bem embalada. Recomendo o Bacon Supreme."</p>
+            <strong>- Camila P.</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <p>Santa Burguer - Rua Dr. Bozano, 1234 - Centro, Santa Maria - RS</p>
+      <a target="_blank" rel="noopener" href="https://wa.me/5555999999999?text=Olá%20Santa%20Burguer!%20Quero%20mais%20informações.">WhatsApp oficial</a>
+    </div>
+  </footer>
+
+  <a
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    href="https://wa.me/5555999999999?text=Olá%20Santa%20Burguer!%20Quero%20fazer%20um%20pedido."
+    aria-label="Falar no WhatsApp">
+    WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
